@@ -1,0 +1,170 @@
+[
+  {
+    "input": null,
+    "reason": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "input": {
+      "chain": "btc",
+      "exposure": {
+        "status": "OUTPUT_KEY_ENCODED",
+        "signatureRecoveryVerified": false
+      },
+      "account": {},
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "BITCOIN_PUBLIC_KEY_EXPOSED"
+  },
+  {
+    "input": {
+      "chain": "btc",
+      "exposure": {
+        "status": "PUBLIC_KEY_REVEALED_BY_SPEND",
+        "signatureRecoveryVerified": false
+      },
+      "account": {},
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "BITCOIN_PUBLIC_KEY_EXPOSED"
+  },
+  {
+    "input": {
+      "chain": "btc",
+      "exposure": {
+        "status": "NOT_OBSERVED_ON_THIS_ADDRESS",
+        "signatureRecoveryVerified": false
+      },
+      "account": {},
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "BITCOIN_KEY_HASH_EXPOSURE_LIMITED"
+  },
+  {
+    "input": {
+      "chain": "btc",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": false
+      },
+      "account": {},
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "BITCOIN_SCRIPT_POLICY_UNVERIFIED"
+  },
+  {
+    "input": {
+      "chain": "evm",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": false
+      },
+      "account": {
+        "kind": "EVM_CONTRACT"
+      },
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "EVM_CONTRACT_POLICY_UNVERIFIED"
+  },
+  {
+    "input": {
+      "chain": "evm",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": false
+      },
+      "account": {
+        "kind": "EVM_DELEGATED_EOA"
+      },
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "DELEGATED_EOA_CONVENTIONAL_AUTHORITY"
+  },
+  {
+    "input": {
+      "chain": "evm",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": true
+      },
+      "account": {
+        "kind": "EVM_EOA_SIGNATURE_VERIFIED",
+        "bytecodePresent": false
+      },
+      "history": {
+        "signatureVerifiedTransactions": 1
+      },
+      "mechanisms": []
+    },
+    "reason": "CONVENTIONAL_EVM_EOA"
+  },
+  {
+    "input": {
+      "chain": "evm",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": false
+      },
+      "account": {
+        "kind": "EVM_EOA_SIGNATURE_VERIFIED",
+        "bytecodePresent": false
+      },
+      "history": {
+        "signatureVerifiedTransactions": 1
+      },
+      "mechanisms": []
+    },
+    "reason": "EVM_NO_CODE_SIGNATURE_UNVERIFIED"
+  },
+  {
+    "input": {
+      "chain": "sol",
+      "exposure": {
+        "status": "OFF_CURVE_IDENTIFIER",
+        "signatureRecoveryVerified": false
+      },
+      "account": {},
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "SOLANA_OFF_CURVE_POLICY_UNVERIFIED"
+  },
+  {
+    "input": {
+      "chain": "sol",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": false
+      },
+      "account": {
+        "kind": "SOL_ACCOUNT_ABSENT"
+      },
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "ACCOUNT_NOT_OBSERVED"
+  },
+  {
+    "input": {
+      "chain": "sol",
+      "exposure": {
+        "status": "UNKNOWN",
+        "signatureRecoveryVerified": false
+      },
+      "account": {
+        "kind": "SOL_SYSTEM_ACCOUNT",
+        "onCurve": true,
+        "executable": false,
+        "dataEmpty": true
+      },
+      "history": {},
+      "mechanisms": []
+    },
+    "reason": "SOLANA_SYSTEM_ACCOUNT_CONVENTIONAL"
+  }
+]

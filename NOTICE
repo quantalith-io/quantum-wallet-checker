@@ -1,0 +1,6 @@
+QUANTALITH Open Research | Quantum Wallet Checker methodology
+Original contributions by QUANTALITH Research contributors.
+Apache License 2.0 applies to original contributions. Names and marks are excluded.
+Independent specifications, external tools and cited works retain their own terms.
+
+Package manager dependencies are fetched separately and retain their licenses. See DEPENDENCIES.json for observed package metadata.
